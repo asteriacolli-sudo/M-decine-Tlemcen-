@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mes Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li>Tableau de bord</li>
+        <li>Emploi du temps</li>
+        <li>Examens</li>
+        <li>Modules</li>
+        <li>Profil</li>
+        <li>Messages</li>
+        <li>Forum</li>
+        <li>Documents</li>
+        <li>Règlement</li>
+        <li>Groupes</li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>Mes Notes</h1>
+      <p>Première année de Médecine (Sous-Groupe 5.b)</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Code</th>
+            <th>Module</th>
+            <th>Date de la correction</th>
+            <th>Note</th>
+            <th>Examen</th>
+            <th>Copie d'examen</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M 105</td><td>Embryologie</td><td>01/02/2026</td><td>10</td><td>EMD 1</td><td><a href="#">Ma copie</a></td></tr>
+          <tr><td>M 108</td><td>Biochimie structurale</td><td>01/02/2026</td><td>10</td><td>EMD 1</td><td><a href="#">Ma copie</a></td></tr>
+          <tr><td>M 101</td><td>Cytologie</td><td>01/02/2026</td><td>12</td><td>EMD 1</td><td><a href="#">Ma copie</a></td></tr>
+          <tr><td>M 109</td><td>Biophysique</td><td>01/02/2026</td><td>15</td><td>EMD 1</td><td><a href="#">Ma copie</a></td></tr>
+          <tr><td>M 109</td><td>Biophysique</td><td>01/02/2026</td><td>15</td><td>TP 1</td><td><a href="#">Ma copie</a></td></tr>
+          <tr><td>M 110</td><td>Biostatistique et informatique</td><td>28/01/2026</td><td>10</td><td>EMD 1</td><td><a href="#">Ma copie</a></td></tr>
+          <tr><td>M 106</td><td>Anatomie générale</td><td>27/01/2026</td><td>10</td><td>EMD 1</td><td><a href="#">Ma copie</a></td></tr>
+        </tbody>
+      </table>
+
+      <div class="calendar">
+        <h2>Février 2026</h2>
+        <p><strong>Lundi 2</strong> — Aucun examen prévu</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mes Notes</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background-color: #0073e6;
+      color: white;
+      padding: 20px;
+      height: 100vh;
+    }
+
+    .sidebar h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar li {
+      margin: 10px 0;
+      cursor: pointer;
+    }
+
+    /* Main content */
+    .content {
+      flex: 1;
+      padding: 30px;
+    }
+
+    .content h1 {
+      color: #0073e6;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #0073e6;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: #eef6ff;
+    }
+
+    a {
+      color: #0073e6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .calendar {
+      background-color: white;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li>Tableau de bord</li>
+        <li>Emploi du temps</li>
+        <li>Examens</li>
+        <li>Modules</li>
+        <li>Profil</li>
+        <li>Messages</li>
+        <li>Forum</li>
+        <li>Documents</li>
+        <li>Règlement</li>
+        <li>Groupes</li>
+      </ul>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+      <h1>Mes Notes</h1>
+      <p>Première année de Médecine (Sous-Groupe 5.b)</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Code</th>
+            <th>Module</th>
+            <th>Date de la correction</th>
+            <th>Note</th>
+            <th>Examen</th>
+            <th>Copie d'examen</th>
+          </tr>
+        </thead>
+        <tbody>
+        
